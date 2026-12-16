@@ -1,0 +1,7 @@
+/.tools/
+/target/
+/frontend/node_modules/
+/frontend/dist/
+/data/
+/*.log
+.env

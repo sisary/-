@@ -1,0 +1,8 @@
+{
+  "name": "campus-events-ui",
+  "private": true,
+  "type": "module",
+  "scripts": { "dev": "vite --configLoader runner", "build": "vite build --configLoader runner" },
+  "dependencies": { "vue": "3.5.25" },
+  "devDependencies": { "@vitejs/plugin-vue": "5.2.4", "vite": "6.4.1" }
+}
